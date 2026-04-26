@@ -11,4 +11,5 @@ public class SendResult {
     }
     public boolean isSuccess() { return isSuccess; }
     public String getErrorMessage() { return errorMessage; }
+
 }
